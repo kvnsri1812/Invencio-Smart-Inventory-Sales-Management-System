@@ -1,4 +1,4 @@
-# 🚀 Invencio – Smart Inventory & Sales Management System
+# Invencio – Smart Inventory & Sales Management System
 
 **Invencio** is a modern, full-featured inventory and sales management system designed to streamline product tracking, order processing, and inventory analytics for small to medium-sized businesses.
 
